@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="616">
+<text x="8" y="20" font-family="sans-serif" font-size="15" font-weight="bold">Run-Risk Score by bank (Dec 2022 Call Reports)</text>
+<text x="8" y="49" font-family="sans-serif" font-size="11">Silicon Valley Bank</text>
+<rect x="230" y="37" width="418" height="14" fill="#c0392b"/>
+<text x="656" y="49" font-family="sans-serif" font-size="11">72.1 CRITICAL</text>
+<text x="8" y="75" font-family="sans-serif" font-size="11">First Republic Bank</text>
+<rect x="230" y="63" width="387" height="14" fill="#e67e22"/>
+<text x="625" y="75" font-family="sans-serif" font-size="11">66.8 HIGH</text>
+<text x="8" y="101" font-family="sans-serif" font-size="11">Signature Bank</text>
+<rect x="230" y="89" width="386" height="14" fill="#e67e22"/>
+<text x="624" y="101" font-family="sans-serif" font-size="11">66.5 HIGH</text>
+<text x="8" y="127" font-family="sans-serif" font-size="11">Zions Bank</text>
+<rect x="230" y="115" width="365" height="14" fill="#e67e22"/>
+<text x="603" y="127" font-family="sans-serif" font-size="11">62.9 HIGH</text>
+<text x="8" y="153" font-family="sans-serif" font-size="11">Wells Fargo Bank</text>
+<rect x="230" y="141" width="303" height="14" fill="#d4ac0d"/>
+<text x="541" y="153" font-family="sans-serif" font-size="11">52.2 ELEVATED</text>
+<text x="8" y="179" font-family="sans-serif" font-size="11">PNC Bank</text>
+<rect x="230" y="167" width="302" height="14" fill="#d4ac0d"/>
+<text x="540" y="179" font-family="sans-serif" font-size="11">52.1 ELEVATED</text>
+<text x="8" y="205" font-family="sans-serif" font-size="11">Huntington National Bank</text>
+<rect x="230" y="193" width="299" height="14" fill="#d4ac0d"/>
+<text x="537" y="205" font-family="sans-serif" font-size="11">51.5 ELEVATED</text>
+<text x="8" y="231" font-family="sans-serif" font-size="11">Western Alliance Bank</text>
+<rect x="230" y="219" width="296" height="14" fill="#d4ac0d"/>
+<text x="534" y="231" font-family="sans-serif" font-size="11">51.1 ELEVATED</text>
+<text x="8" y="257" font-family="sans-serif" font-size="11">Comerica Bank</text>
+<rect x="230" y="245" width="295" height="14" fill="#d4ac0d"/>
+<text x="533" y="257" font-family="sans-serif" font-size="11">50.9 ELEVATED</text>
+<text x="8" y="283" font-family="sans-serif" font-size="11">M&T Bank</text>
+<rect x="230" y="271" width="292" height="14" fill="#d4ac0d"/>
+<text x="530" y="283" font-family="sans-serif" font-size="11">50.4 ELEVATED</text>
+<text x="8" y="309" font-family="sans-serif" font-size="11">First Citizens Bank & Trust</text>
+<rect x="230" y="297" width="290" height="14" fill="#d4ac0d"/>
+<text x="528" y="309" font-family="sans-serif" font-size="11">50.0 ELEVATED</text>
+<text x="8" y="335" font-family="sans-serif" font-size="11">Citizens Bank (RI)</text>
+<rect x="230" y="323" width="284" height="14" fill="#d4ac0d"/>
+<text x="522" y="335" font-family="sans-serif" font-size="11">48.9 ELEVATED</text>
+<text x="8" y="361" font-family="sans-serif" font-size="11">Pacific Western Bank (PacWest)</text>
+<rect x="230" y="349" width="274" height="14" fill="#d4ac0d"/>
+<text x="512" y="361" font-family="sans-serif" font-size="11">47.2 ELEVATED</text>
+<text x="8" y="387" font-family="sans-serif" font-size="11">KeyBank</text>
+<rect x="230" y="375" width="273" height="14" fill="#d4ac0d"/>
+<text x="511" y="387" font-family="sans-serif" font-size="11">47.0 ELEVATED</text>
+<text x="8" y="413" font-family="sans-serif" font-size="11">Flagstar Bank (ex-NYCB)</text>
+<rect x="230" y="401" width="270" height="14" fill="#d4ac0d"/>
+<text x="508" y="413" font-family="sans-serif" font-size="11">46.5 ELEVATED</text>
+<text x="8" y="439" font-family="sans-serif" font-size="11">Bank of America</text>
+<rect x="230" y="427" width="265" height="14" fill="#d4ac0d"/>
+<text x="503" y="439" font-family="sans-serif" font-size="11">45.7 ELEVATED</text>
+<text x="8" y="465" font-family="sans-serif" font-size="11">Truist Bank</text>
+<rect x="230" y="453" width="247" height="14" fill="#d4ac0d"/>
+<text x="485" y="465" font-family="sans-serif" font-size="11">42.6 ELEVATED</text>
+<text x="8" y="491" font-family="sans-serif" font-size="11">Regions Bank</text>
+<rect x="230" y="479" width="219" height="14" fill="#229954"/>
+<text x="457" y="491" font-family="sans-serif" font-size="11">37.7 LOW</text>
+<text x="8" y="517" font-family="sans-serif" font-size="11">JPMorgan Chase Bank</text>
+<rect x="230" y="505" width="213" height="14" fill="#229954"/>
+<text x="451" y="517" font-family="sans-serif" font-size="11">36.7 LOW</text>
+<text x="8" y="543" font-family="sans-serif" font-size="11">Fifth Third Bank</text>
+<rect x="230" y="531" width="213" height="14" fill="#229954"/>
+<text x="451" y="543" font-family="sans-serif" font-size="11">36.7 LOW</text>
+<text x="8" y="569" font-family="sans-serif" font-size="11">Citibank</text>
+<rect x="230" y="557" width="196" height="14" fill="#229954"/>
+<text x="434" y="569" font-family="sans-serif" font-size="11">33.8 LOW</text>
+<text x="8" y="595" font-family="sans-serif" font-size="11">TD Bank</text>
+<rect x="230" y="583" width="152" height="14" fill="#229954"/>
+<text x="390" y="595" font-family="sans-serif" font-size="11">26.2 LOW</text>
+</svg>

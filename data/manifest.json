@@ -1,0 +1,568 @@
+{
+ "source": "FDIC BankFind Suite API - Financials (Call Reports)",
+ "api_base": "https://api.fdic.gov/banks",
+ "fields": [
+  "ASSET",
+  "DEP",
+  "EQ",
+  "DEPUNINS",
+  "DEPINS",
+  "LIAB",
+  "CHBAL",
+  "SC",
+  "SCAF",
+  "SCUS",
+  "SCMUNI",
+  "SCAGE",
+  "FREPO",
+  "OTHBOR",
+  "LNLSNET",
+  "LNLSGRS",
+  "LNATRES",
+  "LNRE",
+  "LNRECONS",
+  "LNREMULT",
+  "LNRENRES",
+  "LNCI",
+  "LNCON",
+  "COREDEP",
+  "EQV",
+  "IDT1CER",
+  "RBCT1J",
+  "RBCRWAJ",
+  "NIMY",
+  "ROA",
+  "IGLSEC"
+ ],
+ "records": [
+  {
+   "cert": 24735,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert24735_20211231.json"
+  },
+  {
+   "cert": 24735,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert24735_20220630.json"
+  },
+  {
+   "cert": 24735,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert24735_20220930.json"
+  },
+  {
+   "cert": 24735,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert24735_20221231.json"
+  },
+  {
+   "cert": 57053,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert57053_20211231.json"
+  },
+  {
+   "cert": 57053,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert57053_20220630.json"
+  },
+  {
+   "cert": 57053,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert57053_20220930.json"
+  },
+  {
+   "cert": 57053,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert57053_20221231.json"
+  },
+  {
+   "cert": 59017,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert59017_20211231.json"
+  },
+  {
+   "cert": 59017,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert59017_20220630.json"
+  },
+  {
+   "cert": 59017,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert59017_20220930.json"
+  },
+  {
+   "cert": 59017,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert59017_20221231.json"
+  },
+  {
+   "cert": 628,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert628_20211231.json"
+  },
+  {
+   "cert": 628,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert628_20220630.json"
+  },
+  {
+   "cert": 628,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert628_20220930.json"
+  },
+  {
+   "cert": 628,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert628_20221231.json"
+  },
+  {
+   "cert": 3510,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert3510_20211231.json"
+  },
+  {
+   "cert": 3510,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert3510_20220630.json"
+  },
+  {
+   "cert": 3510,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert3510_20220930.json"
+  },
+  {
+   "cert": 3510,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert3510_20221231.json"
+  },
+  {
+   "cert": 3511,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert3511_20211231.json"
+  },
+  {
+   "cert": 3511,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert3511_20220630.json"
+  },
+  {
+   "cert": 3511,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert3511_20220930.json"
+  },
+  {
+   "cert": 3511,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert3511_20221231.json"
+  },
+  {
+   "cert": 7213,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert7213_20211231.json"
+  },
+  {
+   "cert": 7213,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert7213_20220630.json"
+  },
+  {
+   "cert": 7213,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert7213_20220930.json"
+  },
+  {
+   "cert": 7213,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert7213_20221231.json"
+  },
+  {
+   "cert": 6384,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert6384_20211231.json"
+  },
+  {
+   "cert": 6384,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert6384_20220630.json"
+  },
+  {
+   "cert": 6384,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert6384_20220930.json"
+  },
+  {
+   "cert": 6384,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert6384_20221231.json"
+  },
+  {
+   "cert": 9846,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert9846_20211231.json"
+  },
+  {
+   "cert": 9846,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert9846_20220630.json"
+  },
+  {
+   "cert": 9846,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert9846_20220930.json"
+  },
+  {
+   "cert": 9846,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert9846_20221231.json"
+  },
+  {
+   "cert": 18409,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert18409_20211231.json"
+  },
+  {
+   "cert": 18409,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert18409_20220630.json"
+  },
+  {
+   "cert": 18409,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert18409_20220930.json"
+  },
+  {
+   "cert": 18409,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert18409_20221231.json"
+  },
+  {
+   "cert": 6672,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert6672_20211231.json"
+  },
+  {
+   "cert": 6672,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert6672_20220630.json"
+  },
+  {
+   "cert": 6672,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert6672_20220930.json"
+  },
+  {
+   "cert": 6672,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert6672_20221231.json"
+  },
+  {
+   "cert": 17534,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert17534_20211231.json"
+  },
+  {
+   "cert": 17534,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert17534_20220630.json"
+  },
+  {
+   "cert": 17534,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert17534_20220930.json"
+  },
+  {
+   "cert": 17534,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert17534_20221231.json"
+  },
+  {
+   "cert": 983,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert983_20211231.json"
+  },
+  {
+   "cert": 983,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert983_20220630.json"
+  },
+  {
+   "cert": 983,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert983_20220930.json"
+  },
+  {
+   "cert": 983,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert983_20221231.json"
+  },
+  {
+   "cert": 588,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert588_20211231.json"
+  },
+  {
+   "cert": 588,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert588_20220630.json"
+  },
+  {
+   "cert": 588,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert588_20220930.json"
+  },
+  {
+   "cert": 588,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert588_20221231.json"
+  },
+  {
+   "cert": 57957,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert57957_20211231.json"
+  },
+  {
+   "cert": 57957,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert57957_20220630.json"
+  },
+  {
+   "cert": 57957,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert57957_20220930.json"
+  },
+  {
+   "cert": 57957,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert57957_20221231.json"
+  },
+  {
+   "cert": 2270,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert2270_20211231.json"
+  },
+  {
+   "cert": 2270,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert2270_20220630.json"
+  },
+  {
+   "cert": 2270,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert2270_20220930.json"
+  },
+  {
+   "cert": 2270,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert2270_20221231.json"
+  },
+  {
+   "cert": 57512,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert57512_20211231.json"
+  },
+  {
+   "cert": 57512,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert57512_20220630.json"
+  },
+  {
+   "cert": 57512,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert57512_20220930.json"
+  },
+  {
+   "cert": 57512,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert57512_20221231.json"
+  },
+  {
+   "cert": 24045,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert24045_20211231.json"
+  },
+  {
+   "cert": 24045,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert24045_20220630.json"
+  },
+  {
+   "cert": 24045,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert24045_20220930.json"
+  },
+  {
+   "cert": 24045,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert24045_20221231.json"
+  },
+  {
+   "cert": 11063,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert11063_20211231.json"
+  },
+  {
+   "cert": 11063,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert11063_20220630.json"
+  },
+  {
+   "cert": 11063,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert11063_20220930.json"
+  },
+  {
+   "cert": 11063,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert11063_20221231.json"
+  },
+  {
+   "cert": 6560,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert6560_20211231.json"
+  },
+  {
+   "cert": 6560,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert6560_20220630.json"
+  },
+  {
+   "cert": 6560,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert6560_20220930.json"
+  },
+  {
+   "cert": 6560,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert6560_20221231.json"
+  },
+  {
+   "cert": 12368,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert12368_20211231.json"
+  },
+  {
+   "cert": 12368,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert12368_20220630.json"
+  },
+  {
+   "cert": 12368,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert12368_20220930.json"
+  },
+  {
+   "cert": 12368,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert12368_20221231.json"
+  },
+  {
+   "cert": 32541,
+   "repdte": "20211231",
+   "found": true,
+   "file": "cert32541_20211231.json"
+  },
+  {
+   "cert": 32541,
+   "repdte": "20220630",
+   "found": true,
+   "file": "cert32541_20220630.json"
+  },
+  {
+   "cert": 32541,
+   "repdte": "20220930",
+   "found": true,
+   "file": "cert32541_20220930.json"
+  },
+  {
+   "cert": 32541,
+   "repdte": "20221231",
+   "found": true,
+   "file": "cert32541_20221231.json"
+  }
+ ],
+ "fetched_on": "2026-12-08"
+}
